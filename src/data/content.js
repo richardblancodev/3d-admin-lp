@@ -198,7 +198,7 @@ export const CONTENT = {
       eyebrow: 'Planes y precios',
       title: 'Precios pensados para tu taller, estés donde estés',
       subtitle:
-        'Elige tu región para ver los planes y métodos de pago disponibles. Todos los planes incluyen acceso completo sin límites de cotizaciones.',
+        'Precios y métodos de pago adaptados automáticamente a tu país. Todos los planes incluyen acceso completo sin límites de cotizaciones.',
       regions: {
         co: 'Colombia (COP)',
         latam: 'LATAM (USD)',
@@ -466,7 +466,7 @@ export const CONTENT = {
       eyebrow: 'Pricing',
       title: 'Simple plans tailored to your market',
       subtitle:
-        'Select your region to see local pricing and supported payment methods. Every plan includes full access with unlimited quotes.',
+        'Pricing and payment methods automatically tailored to your country. Every plan includes full access with unlimited quotes.',
       regions: {
         co: 'Colombia (COP)',
         latam: 'LATAM (USD)',
