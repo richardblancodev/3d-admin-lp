@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0f2137;
+  --color-brand: #005691;
+  --color-brand-soft: #ebf3fa;
+  --color-accent: #f37a1f;
+  --color-muted: #4a5568;
+  --color-line: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafc;
+
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --ink: #0f2137;
+  --blue: #005691;
+  --blue-soft: #ebf3fa;
+  --orange: #f37a1f;
+  --muted: #4a5568;
+  --line: #e2e8f0;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background-color: var(--surface-alt);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(226, 232, 240, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 232, 240, 0.55) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
