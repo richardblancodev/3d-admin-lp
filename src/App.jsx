@@ -371,7 +371,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-[#e2e8f0]">
             <div className="sm:col-span-2 lg:col-span-2 space-y-3">
-              <img src="/logo.svg" alt="3D Admin" className="h-7 w-auto" />
+              <img src="/logo.svg" alt="3D Admin" className="h-[34px] w-auto" />
               <p className="text-sm text-[#4a5568] max-w-sm leading-relaxed">{copy.footer.tagline}</p>
             </div>
 

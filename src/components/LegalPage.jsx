@@ -19,7 +19,7 @@ export default function LegalPage({ docType, lang, setLang, onNavigate }) {
           </button>
 
           <div className="flex items-center gap-3">
-            <img src="/logo.svg" alt="3D Admin" className="h-7 w-auto hidden sm:block" />
+            <img src="/logo.svg" alt="3D Admin" className="h-[34px] w-auto hidden sm:block" />
             <button
               type="button"
               onClick={() => setLang((prev) => (prev === 'es' ? 'en' : 'es'))}

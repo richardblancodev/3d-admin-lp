@@ -20,7 +20,7 @@ export default function Navbar({ lang, setLang, copy }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand */}
         <a href="#" className="flex items-center gap-2.5 shrink-0" aria-label="3D Admin Home">
-          <img src="/logo.svg" alt="3D Admin" className="h-8 w-auto" />
+          <img src="/logo.svg" alt="3D Admin" className="h-[38px] w-auto" />
         </a>
 
         {/* Desktop Nav */}
