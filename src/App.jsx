@@ -23,7 +23,8 @@ import GlobalPresets from './components/GlobalPresets';
 import Pricing from './components/Pricing';
 import ThankYou from './components/ThankYou';
 import LegalPage from './components/LegalPage';
-import { APP_URL, CONTENT, COUNTRY_PRESETS } from './data/content';
+import SupportForms from './components/SupportForms';
+import { APP_URL, CONTENT, COUNTRY_PRESETS, SUPPORT_EMAIL } from './data/content';
 import { LEGAL_CONTENT } from './data/legal';
 
 function getLegalDocFromPath(pathname) {
@@ -35,6 +36,7 @@ function getLegalDocFromPath(pathname) {
 
 export default function App() {
   const [lang, setLang] = useState('es');
+  const [activeFormTab, setActiveFormTab] = useState('contact');
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/'
   );
@@ -333,6 +335,13 @@ export default function App() {
           </div>
         </section>
 
+        {/* Support: Contact & PQRS */}
+        <SupportForms
+          copy={copy}
+          activeFormTab={activeFormTab}
+          setActiveFormTab={setActiveFormTab}
+        />
+
         {/* Final CTA */}
         <section className="px-4 sm:px-6 lg:px-8 pb-20">
           <div className="max-w-6xl mx-auto rounded-3xl bg-[#0f2137] text-white px-6 py-14 sm:px-12 sm:py-16 text-center relative overflow-hidden">
@@ -416,6 +425,29 @@ export default function App() {
                 <li>
                   <a href={APP_URL} target="_blank" rel="noreferrer" className="hover:text-[#005691]">
                     {copy.nav.signIn}
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#contacto"
+                    onClick={() => setActiveFormTab('contact')}
+                    className="hover:text-[#005691]"
+                  >
+                    {copy.support.tabs.contact}
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#contacto"
+                    onClick={() => setActiveFormTab('pqrs')}
+                    className="hover:text-[#005691]"
+                  >
+                    {copy.support.tabs.pqrs}
+                  </a>
+                </li>
+                <li>
+                  <a href={`mailto:${SUPPORT_EMAIL}`} className="hover:text-[#005691]">
+                    {SUPPORT_EMAIL}
                   </a>
                 </li>
               </ul>

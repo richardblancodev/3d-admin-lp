@@ -13,6 +13,7 @@ export default function Navbar({ lang, setLang, copy }) {
     { href: '#global', label: copy.nav.global },
     { href: '#pricing', label: copy.nav.pricing },
     { href: '#roadmap', label: copy.nav.roadmap },
+    { href: '#contacto', label: copy.nav.contact },
   ];
 
   return (

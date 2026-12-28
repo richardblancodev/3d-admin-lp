@@ -1,4 +1,5 @@
 export const APP_URL = 'https://3d-admin-theta.vercel.app/';
+export const SUPPORT_EMAIL = 'support3dadmin@gmail.com';
 
 export const COUNTRY_PRESETS = [
   { id: 'co', flag: '🇨🇴', name: { es: 'Colombia', en: 'Colombia' }, currency: 'COP', symbol: '$', taxLabel: 'IVA', taxRate: 19, samplePrice: '$124.900' },
@@ -22,6 +23,7 @@ export const CONTENT = {
       global: 'Países e impuestos',
       pricing: 'Precios',
       roadmap: 'Próximamente',
+      contact: 'Contacto',
       signIn: 'Iniciar sesión',
       cta: 'Probar ahora',
     },
@@ -156,6 +158,42 @@ export const CONTENT = {
       subtitle: 'Empieza hoy con tus bobinas, impresoras y cotizaciones reales en un solo lugar.',
       button: 'Entrar a 3D Admin',
     },
+    support: {
+      eyebrow: 'Soporte y atención al cliente',
+      title: 'Contáctanos o radica una PQRS',
+      subtitle:
+        '¿Tienes dudas antes de suscribirte o necesitas radicar una Petición, Queja, Reclamo o Sugerencia? Escríbenos directamente a nuestro canal oficial.',
+      tabs: {
+        contact: 'Contáctanos',
+        pqrs: 'Formulario PQRS',
+      },
+      fields: {
+        name: 'Nombre completo',
+        namePlaceholder: 'Ej. Laura Gómez',
+        email: 'Correo electrónico',
+        emailPlaceholder: 'tu@correo.com',
+        workshop: 'Taller o empresa (opcional)',
+        workshopPlaceholder: 'Ej. Impresiones 3D Norte',
+        phone: 'Teléfono / WhatsApp (opcional)',
+        phonePlaceholder: '+57 300 000 0000',
+        pqrsType: 'Tipo de solicitud (PQRS)',
+        pqrsTypes: ['Petición', 'Queja', 'Reclamo', 'Sugerencia'],
+        reference: 'Referencia de pago o cuenta (opcional)',
+        referencePlaceholder: 'Ej. Comprobante Wompi / Paddle',
+        subject: 'Asunto',
+        subjectPlaceholder: '¿En qué podemos ayudarte?',
+        message: 'Mensaje / Descripción detallada',
+        messagePlaceholder: 'Cuéntanos los detalles de tu consulta o solicitud...',
+      },
+      submitContact: 'Enviar mensaje',
+      submitPqrs: 'Radicar PQRS',
+      sending: 'Enviando...',
+      successTitle: '¡Solicitud enviada!',
+      successBody:
+        'Tu mensaje fue enviado a support3dadmin@gmail.com. Te responderemos lo antes posible.',
+      sendAnother: 'Enviar otra solicitud',
+      directEmailLabel: 'Correo directo de soporte:',
+    },
     pricing: {
       eyebrow: 'Planes y precios',
       title: 'Precios pensados para tu taller, estés donde estés',
@@ -251,6 +289,7 @@ export const CONTENT = {
       global: 'Global & Taxes',
       pricing: 'Pricing',
       roadmap: 'Roadmap',
+      contact: 'Contact',
       signIn: 'Sign In',
       cta: 'Get Started',
     },
@@ -384,6 +423,42 @@ export const CONTENT = {
       title: 'Run your 3D printing workshop like a professional business',
       subtitle: 'Start today with your real spools, printers, and quotes unified in one workspace.',
       button: 'Open 3D Admin',
+    },
+    support: {
+      eyebrow: 'Customer Support & PQRS',
+      title: 'Contact Us or Submit a PQRS Request',
+      subtitle:
+        'Have questions before subscribing or need to submit a formal Petition, Complaint, Claim, or Suggestion (PQRS)? Reach our support team directly.',
+      tabs: {
+        contact: 'Contact Us',
+        pqrs: 'PQRS Form',
+      },
+      fields: {
+        name: 'Full name',
+        namePlaceholder: 'e.g. Alex Rivera',
+        email: 'Email address',
+        emailPlaceholder: 'you@email.com',
+        workshop: 'Workshop or company (optional)',
+        workshopPlaceholder: 'e.g. North 3D Print Lab',
+        phone: 'Phone / WhatsApp (optional)',
+        phonePlaceholder: '+1 555 000 0000',
+        pqrsType: 'Request type (PQRS)',
+        pqrsTypes: ['Petition', 'Complaint', 'Claim', 'Suggestion'],
+        reference: 'Payment or account reference (optional)',
+        referencePlaceholder: 'e.g. Paddle / Wompi receipt ID',
+        subject: 'Subject',
+        subjectPlaceholder: 'How can we help you?',
+        message: 'Message / Detailed description',
+        messagePlaceholder: 'Share the details of your inquiry or request...',
+      },
+      submitContact: 'Send Message',
+      submitPqrs: 'Submit PQRS',
+      sending: 'Sending...',
+      successTitle: 'Request sent!',
+      successBody:
+        'Your message has been sent to support3dadmin@gmail.com. We will get back to you shortly.',
+      sendAnother: 'Send another request',
+      directEmailLabel: 'Direct support email:',
     },
     pricing: {
       eyebrow: 'Pricing',

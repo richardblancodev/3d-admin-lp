@@ -61,7 +61,7 @@ export const LEGAL_CONTENT = {
         },
         {
           heading: '5. Tus Derechos',
-          body: 'Puedes solicitar la exportación, corrección o eliminación definitiva de tu cuenta y los datos asociados de tu taller escribiendo a nuestro canal de soporte.',
+          body: 'Puedes solicitar la exportación, corrección o eliminación definitiva de tu cuenta y los datos asociados de tu taller escribiendo a support3dadmin@gmail.com.',
         },
       ],
     },
@@ -84,7 +84,7 @@ export const LEGAL_CONTENT = {
         },
         {
           heading: '4. Cómo Solicitar un Reembolso',
-          body: 'Envía tu solicitud indicando el correo con el que realizaste la compra y el comprobante de pago de Wompi, Paddle o PayPal. Procesaremos la devolución por el mismo medio de pago utilizado dentro de los plazos bancarios estándar (5 a 10 días hábiles).',
+          body: 'Envía tu solicitud a support3dadmin@gmail.com indicando el correo con el que realizaste la compra y el comprobante de pago de Wompi, Paddle o PayPal. Procesaremos la devolución por el mismo medio de pago utilizado dentro de los plazos bancarios estándar (5 a 10 días hábiles).',
         },
       ],
     },
@@ -151,7 +151,7 @@ export const LEGAL_CONTENT = {
         },
         {
           heading: '5. Your Rights',
-          body: 'You may request export, correction, or permanent deletion of your account and associated workshop data at any time by contacting support.',
+          body: 'You may request export, correction, or permanent deletion of your account and associated workshop data at any time by emailing support3dadmin@gmail.com.',
         },
       ],
     },
@@ -174,7 +174,7 @@ export const LEGAL_CONTENT = {
         },
         {
           heading: '4. How to Request a Refund',
-          body: 'Submit your request with the email used at checkout and your Paddle, Wompi, or PayPal receipt. Approved refunds are issued to the original payment method within standard banking timelines (5–10 business days).',
+          body: 'Email your request to support3dadmin@gmail.com with the email used at checkout and your Paddle, Wompi, or PayPal receipt. Approved refunds are issued to the original payment method within standard banking timelines (5–10 business days).',
         },
       ],
     },
