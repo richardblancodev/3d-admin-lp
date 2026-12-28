@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { ArrowRight, CheckCircle2, CreditCard, ShieldCheck } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { ArrowRight, CheckCircle2, CreditCard, Globe2, ShieldCheck } from 'lucide-react';
 import { APP_URL } from '../data/content';
 
 const CHECKOUT_URLS = {
@@ -15,8 +15,51 @@ const CHECKOUT_URLS = {
   },
 };
 
+function detectFallbackRegion() {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    if (
+      tz.startsWith('Europe/') ||
+      tz.startsWith('US/') ||
+      tz.startsWith('Canada/') ||
+      tz === 'America/New_York' ||
+      tz === 'America/Chicago' ||
+      tz === 'America/Denver' ||
+      tz === 'America/Los_Angeles' ||
+      tz === 'America/Toronto' ||
+      tz === 'America/Vancouver'
+    ) {
+      return 'global';
+    }
+  } catch {
+    // Ignore timezone errors
+  }
+  return 'latam';
+}
+
 export default function Pricing({ copy }) {
-  const [region, setRegion] = useState('latam');
+  const [region, setRegion] = useState(detectFallbackRegion);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/geo', { signal: controller.signal })
+      .then((res) => {
+        if (!res.ok) throw new Error('Geo unavailable');
+        const contentType = res.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) throw new Error('Non-JSON response');
+        return res.json();
+      })
+      .then((data) => {
+        if (data?.region === 'latam' || data?.region === 'global') {
+          setRegion(data.region);
+        }
+      })
+      .catch(() => {
+        // Keep timezone fallback when running locally without Vercel Functions
+      });
+
+    return () => controller.abort();
+  }, []);
 
   return (
     <section id="pricing" className="py-20 md:py-28 bg-[#f8fafc]">
@@ -29,34 +72,14 @@ export default function Pricing({ copy }) {
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0f2137] mb-4">
             {copy.pricing.title}
           </h2>
-          <p className="text-base sm:text-lg text-[#4a5568] leading-relaxed mb-8">
+          <p className="text-base sm:text-lg text-[#4a5568] leading-relaxed mb-6">
             {copy.pricing.subtitle}
           </p>
 
-          {/* Region Toggle */}
-          <div className="inline-flex p-1.5 rounded-xl bg-white border border-[#e2e8f0] shadow-xs">
-            <button
-              type="button"
-              onClick={() => setRegion('latam')}
-              className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
-                region === 'latam'
-                  ? 'bg-[#005691] text-white shadow-xs'
-                  : 'text-[#4a5568] hover:text-[#0f2137]'
-              }`}
-            >
-              🌎 {copy.pricing.regions.latam}
-            </button>
-            <button
-              type="button"
-              onClick={() => setRegion('global')}
-              className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ${
-                region === 'global'
-                  ? 'bg-[#005691] text-white shadow-xs'
-                  : 'text-[#4a5568] hover:text-[#0f2137]'
-              }`}
-            >
-              🌍 {copy.pricing.regions.global}
-            </button>
+          {/* Detected Region Indicator */}
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#e2e8f0] shadow-xs text-sm font-semibold text-[#0f2137]">
+            <Globe2 className="w-4 h-4 text-[#005691]" />
+            <span>{copy.pricing.regions[region]}</span>
           </div>
 
           <p className="mt-4 text-xs sm:text-sm font-medium text-[#4a5568]">
