@@ -3,6 +3,11 @@ import { ArrowRight, CheckCircle2, CreditCard, Globe2, ShieldCheck } from 'lucid
 import { APP_URL } from '../data/content';
 
 const CHECKOUT_URLS = {
+  co: {
+    monthly: import.meta.env.VITE_CHECKOUT_CO_MONTHLY_URL || APP_URL,
+    annual: import.meta.env.VITE_CHECKOUT_CO_ANNUAL_URL || APP_URL,
+    lifetime: import.meta.env.VITE_CHECKOUT_CO_LIFETIME_URL || APP_URL,
+  },
   latam: {
     monthly: import.meta.env.VITE_CHECKOUT_LATAM_MONTHLY_URL || APP_URL,
     annual: import.meta.env.VITE_CHECKOUT_LATAM_ANNUAL_URL || APP_URL,
@@ -18,6 +23,7 @@ const CHECKOUT_URLS = {
 function detectFallbackRegion() {
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    if (tz === 'America/Bogota') return 'co';
     if (
       tz.startsWith('Europe/') ||
       tz.startsWith('US/') ||
@@ -50,7 +56,7 @@ export default function Pricing({ copy }) {
         return res.json();
       })
       .then((data) => {
-        if (data?.region === 'latam' || data?.region === 'global') {
+        if (data?.region === 'co' || data?.region === 'latam' || data?.region === 'global') {
           setRegion(data.region);
         }
       })

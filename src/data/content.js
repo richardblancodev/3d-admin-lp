@@ -200,11 +200,13 @@ export const CONTENT = {
       subtitle:
         'Elige tu región para ver los planes y métodos de pago disponibles. Todos los planes incluyen acceso completo sin límites de cotizaciones.',
       regions: {
-        latam: 'LATAM',
+        co: 'Colombia (COP)',
+        latam: 'LATAM (USD)',
         global: 'España, USA, Canadá & UK',
       },
       regionNote: {
-        latam: 'Pagos locales en Colombia con Wompi (PSE, Nequi, Bancolombia) y tarjeta/PayPal internacional.',
+        co: 'Pagos locales en Colombia con Wompi: PSE, Nequi, Bancolombia y tarjetas en pesos colombianos.',
+        latam: 'Resto de Latinoamérica: pagos en dólares (USD) con tarjeta internacional, Apple Pay y PayPal.',
         global: 'España, Estados Unidos, Canadá y Reino Unido: pagos con tarjeta internacional, Apple Pay y PayPal.',
       },
       plans: [
@@ -212,8 +214,8 @@ export const CONTENT = {
           id: 'monthly',
           name: 'Mensual · Pro Taller',
           badge: null,
-          price: { latam: '$20', global: '$30' },
-          period: { latam: 'USD / mes', global: 'USD / mes' },
+          price: { co: '$79.000', latam: '$20', global: '$30' },
+          period: { co: 'COP / mes', latam: 'USD / mes', global: 'USD / mes' },
           description: 'Ideal para talleres en crecimiento que quieren control total mes a mes.',
           features: [
             'Cotizador multi-filamento e insumos (BOM)',
@@ -222,14 +224,14 @@ export const CONTENT = {
             'Exportación contable a Excel (.xlsx) y equipo',
           ],
           cta: 'Elegir Mensual',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_MONTHLY_URL', global: 'VITE_CHECKOUT_GLOBAL_MONTHLY_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_MONTHLY_URL', latam: 'VITE_CHECKOUT_LATAM_MONTHLY_URL', global: 'VITE_CHECKOUT_GLOBAL_MONTHLY_URL' },
         },
         {
           id: 'annual',
           name: 'Anual · 20% de descuento',
           badge: 'Más popular',
-          price: { latam: '$192', global: '$290' },
-          period: { latam: 'USD / año', global: 'USD / año' },
+          price: { co: '$759.000', latam: '$192', global: '$290' },
+          period: { co: 'COP / año', latam: 'USD / año', global: 'USD / año' },
           description: 'Todo el poder de Pro Taller con el 20% de descuento ya aplicado.',
           features: [
             'Todo lo incluido en el plan Mensual',
@@ -238,14 +240,14 @@ export const CONTENT = {
             'Multi-empresa y roles de equipo incluidos',
           ],
           cta: 'Elegir Anual',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_ANNUAL_URL', global: 'VITE_CHECKOUT_GLOBAL_ANNUAL_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_ANNUAL_URL', latam: 'VITE_CHECKOUT_LATAM_ANNUAL_URL', global: 'VITE_CHECKOUT_GLOBAL_ANNUAL_URL' },
         },
         {
           id: 'lifetime',
           name: 'Licencia Única · Fundadores',
           badge: 'Primeros 20 talleres',
-          price: { latam: '$339', global: '$399' },
-          period: { latam: 'USD · pago único', global: 'USD · pago único' },
+          price: { co: '$1.349.000', latam: '$339', global: '$399' },
+          period: { co: 'COP · pago único', latam: 'USD · pago único', global: 'USD · pago único' },
           description: 'Licencia indefinida exclusiva para los primeros 20 talleres fundadores.',
           features: [
             'Acceso indefinido sin mensualidades',
@@ -254,7 +256,7 @@ export const CONTENT = {
             'Ideal para talleres establecidos y print farms',
           ],
           cta: 'Obtener Licencia Única',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_LIFETIME_URL', global: 'VITE_CHECKOUT_GLOBAL_LIFETIME_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_LIFETIME_URL', latam: 'VITE_CHECKOUT_LATAM_LIFETIME_URL', global: 'VITE_CHECKOUT_GLOBAL_LIFETIME_URL' },
         },
       ],
       previewNotice: 'Precios referenciales de lanzamiento — enlaces configurables vía variables de entorno.',
@@ -466,11 +468,13 @@ export const CONTENT = {
       subtitle:
         'Select your region to see local pricing and supported payment methods. Every plan includes full access with unlimited quotes.',
       regions: {
-        latam: 'LATAM',
+        co: 'Colombia (COP)',
+        latam: 'LATAM (USD)',
         global: 'Spain, USA, Canada & UK',
       },
       regionNote: {
-        latam: 'Local payments in Colombia via Wompi (PSE, Nequi, Bancolombia) plus international card/PayPal.',
+        co: 'Local payments in Colombia via Wompi: PSE, Nequi, Bancolombia, and cards in COP.',
+        latam: 'Rest of Latin America: checkout in USD with international cards, Apple Pay, and PayPal.',
         global: 'Spain, United States, Canada & UK: checkout with credit/debit cards, Apple Pay, and PayPal.',
       },
       plans: [
@@ -478,8 +482,8 @@ export const CONTENT = {
           id: 'monthly',
           name: 'Monthly · Pro Workshop',
           badge: null,
-          price: { latam: '$20', global: '$30' },
-          period: { latam: 'USD / mo', global: 'USD / mo' },
+          price: { co: '$79.000', latam: '$20', global: '$30' },
+          period: { co: 'COP / mo', latam: 'USD / mo', global: 'USD / mo' },
           description: 'Built for growing workshops that want full control month-to-month.',
           features: [
             'Multi-filament & hardware BOM quoter',
@@ -488,14 +492,14 @@ export const CONTENT = {
             'Multi-sheet Excel (.xlsx) export & team roles',
           ],
           cta: 'Choose Monthly',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_MONTHLY_URL', global: 'VITE_CHECKOUT_GLOBAL_MONTHLY_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_MONTHLY_URL', latam: 'VITE_CHECKOUT_LATAM_MONTHLY_URL', global: 'VITE_CHECKOUT_GLOBAL_MONTHLY_URL' },
         },
         {
           id: 'annual',
           name: 'Annual · Save 20%',
           badge: 'Most Popular',
-          price: { latam: '$192', global: '$290' },
-          period: { latam: 'USD / yr', global: 'USD / yr' },
+          price: { co: '$759.000', latam: '$192', global: '$290' },
+          period: { co: 'COP / yr', latam: 'USD / yr', global: 'USD / yr' },
           description: 'Full Pro Workshop access with the 20% annual discount already applied.',
           features: [
             'Everything in the Monthly plan',
@@ -504,14 +508,14 @@ export const CONTENT = {
             'Multi-company & team member invites included',
           ],
           cta: 'Choose Annual',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_ANNUAL_URL', global: 'VITE_CHECKOUT_GLOBAL_ANNUAL_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_ANNUAL_URL', latam: 'VITE_CHECKOUT_LATAM_ANNUAL_URL', global: 'VITE_CHECKOUT_GLOBAL_ANNUAL_URL' },
         },
         {
           id: 'lifetime',
           name: 'One-Time · Founding License',
           badge: 'First 20 workshops',
-          price: { latam: '$339', global: '$399' },
-          period: { latam: 'USD · one-time', global: 'USD · one-time' },
+          price: { co: '$1.349.000', latam: '$339', global: '$399' },
+          period: { co: 'COP · one-time', latam: 'USD · one-time', global: 'USD · one-time' },
           description: 'Indefinite license exclusively for our first 20 founding workshops.',
           features: [
             'Indefinite access with zero recurring fees',
@@ -520,7 +524,7 @@ export const CONTENT = {
             'Ideal for established workshops & print farms',
           ],
           cta: 'Get Founding License',
-          envKey: { latam: 'VITE_CHECKOUT_LATAM_LIFETIME_URL', global: 'VITE_CHECKOUT_GLOBAL_LIFETIME_URL' },
+          envKey: { co: 'VITE_CHECKOUT_CO_LIFETIME_URL', latam: 'VITE_CHECKOUT_LATAM_LIFETIME_URL', global: 'VITE_CHECKOUT_GLOBAL_LIFETIME_URL' },
         },
       ],
       previewNotice: 'Launch reference pricing — checkout links configurable via environment variables.',
