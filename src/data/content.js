@@ -214,7 +214,7 @@ export const CONTENT = {
           id: 'monthly',
           name: 'Mensual · Pro Taller',
           badge: null,
-          price: { co: '$79.000', latam: '$20', global: '$30' },
+          price: { co: '$70.000', latam: '$20', global: '$30' },
           period: { co: 'COP / mes', latam: 'USD / mes', global: 'USD / mes' },
           description: 'Ideal para talleres en crecimiento que quieren control total mes a mes.',
           features: [
@@ -230,7 +230,7 @@ export const CONTENT = {
           id: 'annual',
           name: 'Anual · 20% de descuento',
           badge: 'Más popular',
-          price: { co: '$759.000', latam: '$192', global: '$290' },
+          price: { co: '$672.000', latam: '$192', global: '$290' },
           period: { co: 'COP / año', latam: 'USD / año', global: 'USD / año' },
           description: 'Todo el poder de Pro Taller con el 20% de descuento ya aplicado.',
           features: [
@@ -246,7 +246,7 @@ export const CONTENT = {
           id: 'lifetime',
           name: 'Licencia Única · Fundadores',
           badge: 'Primeros 20 talleres',
-          price: { co: '$1.349.000', latam: '$339', global: '$399' },
+          price: { co: '$1.186.500', latam: '$339', global: '$399' },
           period: { co: 'COP · pago único', latam: 'USD · pago único', global: 'USD · pago único' },
           description: 'Licencia indefinida exclusiva para los primeros 20 talleres fundadores.',
           features: [
@@ -482,7 +482,7 @@ export const CONTENT = {
           id: 'monthly',
           name: 'Monthly · Pro Workshop',
           badge: null,
-          price: { co: '$79.000', latam: '$20', global: '$30' },
+          price: { co: '$70.000', latam: '$20', global: '$30' },
           period: { co: 'COP / mo', latam: 'USD / mo', global: 'USD / mo' },
           description: 'Built for growing workshops that want full control month-to-month.',
           features: [
@@ -498,7 +498,7 @@ export const CONTENT = {
           id: 'annual',
           name: 'Annual · Save 20%',
           badge: 'Most Popular',
-          price: { co: '$759.000', latam: '$192', global: '$290' },
+          price: { co: '$672.000', latam: '$192', global: '$290' },
           period: { co: 'COP / yr', latam: 'USD / yr', global: 'USD / yr' },
           description: 'Full Pro Workshop access with the 20% annual discount already applied.',
           features: [
@@ -514,7 +514,7 @@ export const CONTENT = {
           id: 'lifetime',
           name: 'One-Time · Founding License',
           badge: 'First 20 workshops',
-          price: { co: '$1.349.000', latam: '$339', global: '$399' },
+          price: { co: '$1.186.500', latam: '$339', global: '$399' },
           period: { co: 'COP · one-time', latam: 'USD · one-time', global: 'USD · one-time' },
           description: 'Indefinite license exclusively for our first 20 founding workshops.',
           features: [
