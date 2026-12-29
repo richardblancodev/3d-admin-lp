@@ -6,9 +6,8 @@ const ACTIVATE_ENDPOINT = 'https://vurfrwlhimcvnyzoizwh.supabase.co/functions/v1
 
 export default function ThankYou({ copy, onBackHome }) {
   const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-  const initialTxId = params?.get('id') || params?.get('tx') || '';
+  const transactionId = params?.get('id') || params?.get('tx') || '';
 
-  const [transactionId, setTransactionId] = useState(initialTxId);
   const [email, setEmail] = useState('');
   const [companyName, setCompanyName] = useState('');
   const [loading, setLoading] = useState(false);
@@ -34,7 +33,11 @@ export default function ThankYou({ copy, onBackHome }) {
       });
       const data = await res.json();
       if (!res.ok) {
-        throw new Error(data.error || data.message || 'No se pudo activar el taller.');
+        throw new Error(
+          data.error ||
+            data.message ||
+            (isEs ? 'No se pudo activar el taller.' : 'Could not activate workshop.')
+        );
       }
       if (data.status === 'pending') {
         setErrorMsg(data.message);
@@ -42,7 +45,13 @@ export default function ThankYou({ copy, onBackHome }) {
         setResult(data);
       }
     } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : 'Error al validar el pago.');
+      setErrorMsg(
+        err instanceof Error
+          ? err.message
+          : isEs
+            ? 'Error al validar el pago.'
+            : 'Error validating payment.'
+      );
     } finally {
       setLoading(false);
     }
@@ -71,7 +80,19 @@ export default function ThankYou({ copy, onBackHome }) {
             : copy.thankYou.subtitle}
         </p>
 
-        {!result ? (
+        {result ? (
+          <div className="bg-emerald-50 rounded-2xl border border-emerald-200 p-5 text-left space-y-2 mb-6 text-sm text-emerald-900">
+            <div className="font-bold">
+              {isEs ? 'Plan activado:' : 'Activated plan:'}{' '}
+              <span className="uppercase">{result.plan_type}</span>
+            </div>
+            <div>
+              {isEs
+                ? 'Revisa tu bandeja de entrada (y spam) para crear tu contraseña e ingresar a 3D Admin.'
+                : 'Check your inbox (and spam folder) to set your password and sign in to 3D Admin.'}
+            </div>
+          </div>
+        ) : transactionId ? (
           <form
             onSubmit={handleActivate}
             className="bg-[#f8fafc] rounded-2xl border border-[#e2e8f0] p-5 text-left space-y-4 mb-6"
@@ -89,7 +110,7 @@ export default function ThankYou({ copy, onBackHome }) {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="tu@correo.com"
+                placeholder={isEs ? 'tu@correo.com' : 'you@email.com'}
                 className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#e2e8f0] text-sm text-[#0f2137] focus:outline-none focus:border-[#005691]"
               />
             </div>
@@ -104,20 +125,6 @@ export default function ThankYou({ copy, onBackHome }) {
                 onChange={(e) => setCompanyName(e.target.value)}
                 placeholder={isEs ? 'Ej. Taller 3D Norte' : 'e.g. North 3D Lab'}
                 className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#e2e8f0] text-sm text-[#0f2137] focus:outline-none focus:border-[#005691]"
-              />
-            </div>
-
-            <div>
-              <label className="block text-xs font-semibold text-[#0f2137] mb-1">
-                {isEs ? 'ID de transacción (Wompi) *' : 'Transaction ID (Wompi) *'}
-              </label>
-              <input
-                type="text"
-                required
-                value={transactionId}
-                onChange={(e) => setTransactionId(e.target.value)}
-                placeholder="123456-1700000000-12345"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#e2e8f0] text-sm font-mono text-[#0f2137] focus:outline-none focus:border-[#005691]"
               />
             </div>
 
@@ -136,24 +143,25 @@ export default function ThankYou({ copy, onBackHome }) {
               {loading && <Loader2 className="w-4 h-4 animate-spin" />}
               {isEs ? 'Activar taller y enviar correo' : 'Activate workshop & send email'}
             </button>
-
-            <p className="text-[11px] text-[#4a5568] leading-relaxed">
-              {isEs
-                ? `¿Pagaste con PayPal? Tu invitación se envía al correo de PayPal automáticamente tras confirmar el pago, o escríbenos a ${SUPPORT_EMAIL}.`
-                : `Paid with PayPal? Your invitation is sent automatically to your PayPal email, or contact ${SUPPORT_EMAIL}.`}
-            </p>
           </form>
         ) : (
-          <div className="bg-emerald-50 rounded-2xl border border-emerald-200 p-5 text-left space-y-2 mb-6 text-sm text-emerald-900">
-            <div className="font-bold">
-              {isEs ? 'Plan activado:' : 'Activated plan:'}{' '}
-              <span className="uppercase">{result.plan_type}</span>
+          <div className="bg-[#f8fafc] rounded-2xl border border-[#e2e8f0] p-5 text-left space-y-3 mb-6">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#005691]">
+              {copy.thankYou.stepsTitle}
             </div>
-            <div>
+            {copy.thankYou.steps.map((step, idx) => (
+              <div key={step} className="flex items-start gap-3 text-sm text-[#0f2137]">
+                <span className="w-5 h-5 rounded-full bg-[#005691] text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                  {idx + 1}
+                </span>
+                <span>{step}</span>
+              </div>
+            ))}
+            <p className="text-[11px] text-[#4a5568] pt-2 border-t border-[#e2e8f0]">
               {isEs
-                ? 'Revisa tu bandeja de entrada (y spam) para crear tu contraseña e ingresar a 3D Admin.'
-                : 'Check your inbox (and spam folder) to set your password and sign in to 3D Admin.'}
-            </div>
+                ? `¿No ves el correo en 5 minutos? Escríbenos a ${SUPPORT_EMAIL}.`
+                : `Don't see the email within 5 minutes? Contact us at ${SUPPORT_EMAIL}.`}
+            </p>
           </div>
         )}
 

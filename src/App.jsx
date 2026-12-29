@@ -35,11 +35,13 @@ function getLegalDocFromPath(pathname) {
 }
 
 export default function App() {
-  const [lang, setLang] = useState('es');
-  const [activeFormTab, setActiveFormTab] = useState('contact');
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname : '/'
   );
+  const [lang, setLang] = useState(() =>
+    pathname === '/thank-you' || pathname === '/thankyou' ? 'en' : 'es'
+  );
+  const [activeFormTab, setActiveFormTab] = useState('contact');
   const copy = CONTENT[lang];
 
   useEffect(() => {
@@ -56,7 +58,7 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  if (pathname === '/gracias' || pathname === '/thank-you') {
+  if (pathname === '/gracias' || pathname === '/thank-you' || pathname === '/thankyou') {
     return <ThankYou copy={copy} onBackHome={() => navigateTo('/')} />;
   }
 
