@@ -158,6 +158,33 @@ export const CONTENT = {
       subtitle: 'Empieza hoy con tus bobinas, impresoras y cotizaciones reales en un solo lugar.',
       button: 'Entrar a 3D Admin',
     },
+    faq: {
+      eyebrow: 'Preguntas frecuentes',
+      title: 'Respuestas claras sobre 3D Admin',
+      subtitle: 'Todo lo que necesitas saber sobre costeo multi-filamento, inventario, monedas y activación.',
+      items: [
+        {
+          q: '¿Cómo calcular el precio de una impresión 3D con varios filamentos e insumos?',
+          a: 'En 3D Admin ingresas los gramos y horas totales directamente desde tu slicer en modo por pedido completo o por pieza, combinas dos o más bobinas con distinto costo por gramo, sumas energía eléctrica (kWh), desgaste de impresora, mano de obra e insumos como imanes o argollas, y ves el costo real y margen neto en vivo.',
+        },
+        {
+          q: '¿Cómo controla 3D Admin el inventario de bobinas y accesorios?',
+          a: 'Al convertir una cotización en pedido y pasarla a producción (En impresión), 3D Admin descuenta automáticamente los gramos usados de cada bobina y las unidades de cada insumo (BOM). Si un pedido se cancela, permite recuperar el stock.',
+        },
+        {
+          q: '¿Qué países, monedas e impuestos soporta 3D Admin?',
+          a: 'Incluye presets listos para Colombia (COP, IVA), México (MXN, IVA), Perú (PEN, IGV), Argentina (ARS, IVA), Chile (CLP, IVA), Ecuador (USD, IVA), Venezuela (USD/VES, IVA), España (EUR, IVA), Estados Unidos (USD, Sales Tax), Canadá (CAD, GST/HST) y Reino Unido (GBP, VAT), con interfaz bilingüe en Español e Inglés.',
+        },
+        {
+          q: '¿Cómo se activa mi taller después de pagar?',
+          a: 'La activación es automática: tras pagar con Wompi o PayPal, se aprovisiona tu taller en segundos y recibes un correo de invitación para crear tu contraseña e ingresar directamente a https://3d-admin-theta.vercel.app/.',
+        },
+        {
+          q: '¿Qué diferencia hay entre los planes Mensual, Anual y Licencia Única Fundadores?',
+          a: 'Los planes Mensual y Anual dan acceso completo durante el periodo contratado (con 20% de descuento en el anual). La Licencia Única Fundadores es un pago único exclusivo para los primeros 20 talleres y nunca vence.',
+        },
+      ],
+    },
     support: {
       eyebrow: 'Soporte y atención al cliente',
       title: 'Contáctanos o radica una PQRS',
@@ -425,6 +452,33 @@ export const CONTENT = {
       title: 'Run your 3D printing workshop like a professional business',
       subtitle: 'Start today with your real spools, printers, and quotes unified in one workspace.',
       button: 'Open 3D Admin',
+    },
+    faq: {
+      eyebrow: 'Frequently asked questions',
+      title: 'Clear answers about 3D Admin',
+      subtitle: 'Everything you need to know about multi-filament costing, inventory, currencies, and activation.',
+      items: [
+        {
+          q: 'How do I calculate 3D print pricing with multiple filaments and hardware?',
+          a: 'In 3D Admin you enter total slicer grams and print hours in full-batch or per-piece mode, combine two or more spools with different per-gram costs, add electricity (kWh), printer wear, labor, and hardware BOM items like magnets or keyrings, and see your real cost and net margin live.',
+        },
+        {
+          q: 'How does 3D Admin track spool and hardware inventory?',
+          a: 'When you convert a quote into an order and move it into production (Printing), 3D Admin automatically deducts the exact grams from each spool and units from each hardware supply. If an order is cancelled, stock can be restored.',
+        },
+        {
+          q: 'Which countries, currencies, and tax labels are supported?',
+          a: '3D Admin ships with one-click presets for Colombia (COP, IVA), Mexico (MXN, IVA), Peru (PEN, IGV), Argentina (ARS, IVA), Chile (CLP, IVA), Ecuador (USD, IVA), Venezuela (USD/VES, IVA), Spain (EUR, IVA), United States (USD, Sales Tax), Canada (CAD, GST/HST), and the UK (GBP, VAT), with live EN / ES switching.',
+        },
+        {
+          q: 'How is my workshop activated after payment?',
+          a: 'Activation is automatic: right after paying via Wompi or PayPal, your workshop is provisioned in seconds and you receive an email invitation to set your password and sign in to https://3d-admin-theta.vercel.app/.',
+        },
+        {
+          q: 'What is the difference between Monthly, Annual, and the Founding License?',
+          a: 'Monthly and Annual plans provide full access during the billing period (with 20% savings on Annual). The Founding One-Time License is limited to the first 20 workshops and never expires.',
+        },
+      ],
     },
     support: {
       eyebrow: 'Customer Support & PQRS',

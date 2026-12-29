@@ -24,6 +24,7 @@ import Pricing from './components/Pricing';
 import ThankYou from './components/ThankYou';
 import LegalPage from './components/LegalPage';
 import SupportForms from './components/SupportForms';
+import FaqSection from './components/FaqSection';
 import { APP_URL, CONTENT, COUNTRY_PRESETS, SUPPORT_EMAIL } from './data/content';
 import { LEGAL_CONTENT } from './data/legal';
 
@@ -49,6 +50,14 @@ export default function App() {
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title =
+      lang === 'es'
+        ? '3D Admin — Software de gestión, cotizador e inventario para talleres de impresión 3D'
+        : '3D Admin — 3D Printing Workshop Costing, Inventory & Management Software';
+  }, [lang]);
 
   const navigateTo = (path) => {
     if (typeof window !== 'undefined' && window.location.pathname !== path) {
@@ -343,6 +352,9 @@ export default function App() {
           activeFormTab={activeFormTab}
           setActiveFormTab={setActiveFormTab}
         />
+
+        {/* FAQ */}
+        <FaqSection copy={copy} />
 
         {/* Final CTA */}
         <section className="px-4 sm:px-6 lg:px-8 pb-20">

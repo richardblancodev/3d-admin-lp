@@ -3,11 +3,52 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>3D Admin — Software de gestión, costeo e inventario para talleres de impresión 3D</title>
+    <title>3D Admin — Software de gestión, cotizador e inventario para talleres de impresión 3D</title>
     <meta
       name="description"
-      content="Cotiza con precisión, controla tus bobinas e insumos y conoce tu ganancia real en cada pedido de impresión 3D. Multi-filamento, BOM, producción, cobros y exportación a Excel."
+      content="Cotiza impresiones 3D con múltiples filamentos e insumos (BOM), controla tus bobinas en stock, gestiona pedidos, cobros y exporta reportes contables en Excel (.xlsx). Disponible en Español e Inglés."
     />
+    <meta
+      name="keywords"
+      content="3D Admin, software impresión 3D, cotizador impresión 3D, calculadora costos impresión 3D, inventario filamento, control bobinas 3D, gestión taller impresión 3D, print farm software, 3D printing cost calculator, filament inventory software"
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="author" content="3D Admin" />
+    <link rel="canonical" href="https://3d-admin-lp.vercel.app/" />
+
+    <!-- Open Graph / Meta / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="3D Admin" />
+    <meta property="og:url" content="https://3d-admin-lp.vercel.app/" />
+    <meta
+      property="og:title"
+      content="3D Admin — Cotizador, inventario y finanzas para talleres de impresión 3D"
+    />
+    <meta
+      property="og:description"
+      content="Cotiza con precisión multi-filamento e insumos (BOM), descuenta bobinas automáticamente al imprimir y conoce tu ganancia real en cada pedido."
+    />
+    <meta property="og:image" content="https://3d-admin-lp.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="3D Admin — Software de gestión para talleres de impresión 3D"
+    />
+    <meta
+      name="twitter:description"
+      content="Cotizador multi-filamento, inventario BOM, producción, cobros PDF y exportación a Excel (.xlsx) para talleres de impresión 3D."
+    />
+    <meta name="twitter:image" content="https://3d-admin-lp.vercel.app/og-image.png" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,6 +56,118 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Manrope:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Structured Data for Google, Gemini, ChatGPT & Meta AI -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://3d-admin-lp.vercel.app/#organization",
+            "name": "3D Admin",
+            "url": "https://3d-admin-lp.vercel.app/",
+            "logo": "https://3d-admin-lp.vercel.app/logo.svg",
+            "email": "support3dadmin@gmail.com",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "support3dadmin@gmail.com",
+              "contactType": "customer support",
+              "availableLanguage": ["Spanish", "English"]
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://3d-admin-lp.vercel.app/#software",
+            "name": "3D Admin",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "url": "https://3d-admin-lp.vercel.app/",
+            "installUrl": "https://3d-admin-theta.vercel.app/",
+            "screenshot": "https://3d-admin-lp.vercel.app/og-image.png",
+            "inLanguage": ["es", "en"],
+            "description": "Plataforma SaaS de gestión integral, cotizador multi-filamento, inventario de bobinas e insumos (BOM), seguimiento de producción, pagos y exportación contable en Excel (.xlsx) para talleres y negocios de impresión 3D.",
+            "publisher": { "@id": "https://3d-admin-lp.vercel.app/#organization" },
+            "featureList": [
+              "Cotizador de costos por pedido completo o por pieza",
+              "Soporte multi-filamento (2 o más bobinas distintas)",
+              "Control de insumos y accesorios BOM con descuento automático",
+              "Ajuste manual de precio con margen real en vivo",
+              "Gestión de pedidos y flujo de producción",
+              "Pagos, abonos parciales y cuentas de cobro PDF",
+              "Exportación contable a Excel (.xlsx)",
+              "Presets multi-moneda e impuestos para Colombia, México, Perú, Argentina, Chile, Ecuador, Venezuela, España, EE. UU., Canadá y Reino Unido"
+            ],
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Plan Mensual Pro Taller (Colombia)",
+                "price": "70000",
+                "priceCurrency": "COP"
+              },
+              {
+                "@type": "Offer",
+                "name": "Plan Mensual Pro Taller (LATAM)",
+                "price": "20",
+                "priceCurrency": "USD"
+              },
+              {
+                "@type": "Offer",
+                "name": "Monthly Pro Workshop (Spain, USA, Canada & UK)",
+                "price": "30",
+                "priceCurrency": "USD"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://3d-admin-lp.vercel.app/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cómo calcular el precio de una impresión 3D con varios filamentos e insumos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "En 3D Admin puedes ingresar los gramos y horas totales directamente desde tu slicer en modo por pedido completo o por pieza, combinar dos o más bobinas con distinto costo por gramo, sumar energía eléctrica (kWh), desgaste de impresora, mano de obra e insumos como imanes o argollas, y obtener el costo real y margen neto en vivo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo controla 3D Admin el inventario de bobinas y accesorios?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Al convertir una cotización en pedido y pasarla a producción (En impresión), 3D Admin descuenta automáticamente los gramos usados de cada bobina y las unidades de cada insumo (BOM). Si un pedido se cancela, permite recuperar el stock."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué países, monedas e impuestos soporta 3D Admin?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "3D Admin incluye presets listos para Colombia (COP, IVA), México (MXN, IVA), Perú (PEN, IGV), Argentina (ARS, IVA), Chile (CLP, IVA), Ecuador (USD, IVA), Venezuela (USD/VES, IVA), España (EUR, IVA), Estados Unidos (USD, Sales Tax), Canadá (CAD, GST/HST) y Reino Unido (GBP, VAT), con interfaz bilingüe en Español e Inglés."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se activa mi taller después de pagar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La activación es automática: tras pagar con Wompi o PayPal, se aprovisiona tu taller en segundos y recibes un correo de invitación para crear tu contraseña e ingresar directamente a https://3d-admin-theta.vercel.app/."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué diferencia hay entre los planes Mensual, Anual y Licencia Única Fundadores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los planes Mensual y Anual dan acceso completo durante el periodo contratado (con 20% de descuento en el anual). La Licencia Única Fundadores es un pago único exclusivo para los primeros 20 talleres y nunca vence."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#f8fafc] text-[#0f2137] antialiased selection:bg-[#ebf3fa] selection:text-[#005691]">
     <div id="root"></div>

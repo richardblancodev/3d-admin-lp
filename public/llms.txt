@@ -1,0 +1,30 @@
+# 3D Admin
+
+> Software web SaaS de gestión integral, cotizador multi-filamento, inventario de bobinas e insumos (BOM), control de producción, pagos y exportación contable en Excel (.xlsx) para talleres y negocios de impresión 3D.
+
+- Website: https://3d-admin-lp.vercel.app/
+- Web App: https://3d-admin-theta.vercel.app/
+- Languages: Español (ES), English (EN)
+- Support & PQRS: support3dadmin@gmail.com
+
+## Qué problema resuelve 3D Admin
+Los talleres de impresión 3D suelen perder margen al calcular manualmente gramos de varios filamentos, tiempo de impresión, energía eléctrica (kWh), desgaste de impresora, mano de obra e insumos adicionales (imanes, argollas, tornillos, empaques). 3D Admin permite ingresar los totales del slicer por pedido completo o por pieza, combinar múltiples bobinas con distinto costo por gramo, descontar stock automáticamente al pasar a producción y conocer la ganancia neta y margen real en vivo.
+
+## Funcionalidades principales
+- **Cotizador Multi-filamento:** Soporte para 2 o más bobinas distintas, modo por pedido completo o por pieza, cálculo de kWh, desgaste/hora y mano de obra.
+- **Inventario y BOM (Bill of Materials):** Control de gramos disponibles por bobina e insumos/accesorios con descuento automático al iniciar impresión y recuperación al cancelar.
+- **Ajuste Manual con Margen Real:** Descuentos o recargos por precio fijo, monto o porcentaje con cálculo en vivo de ganancia neta y alertas bajo costo.
+- **Gestión de Pedidos:** Flujo completo Pendiente -> En impresión -> Post-procesamiento -> Entregado.
+- **Pagos, Abonos y PDF:** Registro de abonos parciales, saldos pendientes, devoluciones y cuentas de cobro PDF.
+- **Exportación a Excel (.xlsx):** Libros contables multi-hoja listos para contabilidad.
+- **Multi-país y Multi-moneda:** Presets nativos para Colombia (COP, IVA 19%), México (MXN, IVA 16%), Perú (PEN, IGV 18%), Argentina (ARS, IVA 21%), Chile (CLP, IVA 19%), Ecuador (USD, IVA 15%), Venezuela (USD/VES, IVA 16%), España (EUR, IVA 21%), Estados Unidos (USD, Sales Tax), Canadá (CAD, GST/HST) y Reino Unido (GBP, VAT 20%).
+
+## Planes y Precios
+- **Colombia (COP vía Wompi - PSE, Nequi, Bancolombia, tarjetas):** Mensual \$70.000 COP | Anual \$672.000 COP | Licencia Única Fundadores (primeros 20 talleres) \$1.186.500 COP.
+- **Resto de LATAM (USD):** Mensual \$20 USD | Anual \$192 USD | Licencia Única Fundadores \$339 USD.
+- **España, Estados Unidos, Canadá y Reino Unido (USD):** Mensual \$30 USD | Anual \$290 USD | Licencia Única Fundadores \$399 USD.
+
+## Enlaces legales
+- Términos de Servicio: https://3d-admin-lp.vercel.app/terminos
+- Política de Privacidad: https://3d-admin-lp.vercel.app/privacidad
+- Política de Reembolsos: https://3d-admin-lp.vercel.app/reembolsos
