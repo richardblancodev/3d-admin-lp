@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { CheckCircle2, FileText, Mail, MessageSquare, Send } from 'lucide-react';
-import { SUPPORT_EMAIL } from '../data/content';
+import { CheckCircle2, FileText, Instagram, Mail, MessageSquare, Send } from 'lucide-react';
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL, SUPPORT_EMAIL } from '../data/content';
 
 export default function SupportForms({ copy, activeFormTab, setActiveFormTab }) {
   const s = copy.support;
@@ -99,15 +99,27 @@ export default function SupportForms({ copy, activeFormTab, setActiveFormTab }) 
           </h2>
           <p className="text-base text-[#4a5568] leading-relaxed mb-5">{s.subtitle}</p>
 
-          <a
-            href={`mailto:${SUPPORT_EMAIL}`}
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#005691] bg-[#ebf3fa] px-3.5 py-1.5 rounded-lg hover:bg-[#005691] hover:text-white transition-colors"
-          >
-            <Mail className="w-3.5 h-3.5" />
-            <span>
-              {s.directEmailLabel} {SUPPORT_EMAIL}
-            </span>
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-2.5">
+            <a
+              href={`mailto:${SUPPORT_EMAIL}`}
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#005691] bg-[#ebf3fa] px-3.5 py-1.5 rounded-lg hover:bg-[#005691] hover:text-white transition-colors"
+            >
+              <Mail className="w-3.5 h-3.5" />
+              <span>
+                {s.directEmailLabel} {SUPPORT_EMAIL}
+              </span>
+            </a>
+
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0f2137] bg-[#f8fafc] border border-[#e2e8f0] px-3.5 py-1.5 rounded-lg hover:border-[#005691] hover:text-[#005691] transition-colors"
+            >
+              <Instagram className="w-3.5 h-3.5 text-[#005691]" />
+              <span>Instagram {INSTAGRAM_HANDLE}</span>
+            </a>
+          </div>
         </div>
 
         {/* Form Switcher */}

@@ -5,6 +5,7 @@
 - Website: https://3d-admin-lp.vercel.app/
 - Web App: https://3d-admin-theta.vercel.app/
 - Languages: Español (ES), English (EN)
+- Instagram: https://www.instagram.com/3dadmin_/ (@3dadmin_)
 - Support & PQRS: support3dadmin@gmail.com
 
 ## Qué problema resuelve 3D Admin

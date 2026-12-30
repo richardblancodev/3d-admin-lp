@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Menu, X, Globe, ArrowUpRight } from 'lucide-react';
-import { APP_URL } from '../data/content';
+import { Menu, X, Globe, ArrowUpRight, Instagram } from 'lucide-react';
+import { APP_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../data/content';
 
 export default function Navbar({ lang, setLang, copy }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -39,6 +39,18 @@ export default function Navbar({ lang, setLang, copy }) {
 
         {/* Actions */}
         <div className="hidden md:flex items-center gap-3">
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold text-[#4a5568] hover:text-[#005691] hover:bg-[#f8fafc] border border-[#e2e8f0] transition-colors"
+            aria-label={`Instagram ${INSTAGRAM_HANDLE}`}
+            title={`Instagram ${INSTAGRAM_HANDLE}`}
+          >
+            <Instagram className="w-3.5 h-3.5 text-[#005691]" />
+            <span className="hidden lg:inline">{INSTAGRAM_HANDLE}</span>
+          </a>
+
           <button
             type="button"
             onClick={toggleLang}
@@ -104,6 +116,15 @@ export default function Navbar({ lang, setLang, copy }) {
             </a>
           ))}
           <div className="pt-3 border-t border-[#e2e8f0] flex flex-col gap-2">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl border border-[#e2e8f0] text-sm font-semibold text-[#0f2137]"
+            >
+              <Instagram className="w-4 h-4 text-[#005691]" />
+              {INSTAGRAM_HANDLE}
+            </a>
             <a
               href={APP_URL}
               target="_blank"

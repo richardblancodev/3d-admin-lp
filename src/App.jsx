@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   FileCode2,
   FileSpreadsheet,
+  Instagram,
   Layers,
   QrCode,
   ShieldCheck,
@@ -25,7 +26,7 @@ import ThankYou from './components/ThankYou';
 import LegalPage from './components/LegalPage';
 import SupportForms from './components/SupportForms';
 import FaqSection from './components/FaqSection';
-import { APP_URL, CONTENT, COUNTRY_PRESETS, SUPPORT_EMAIL } from './data/content';
+import { APP_URL, CONTENT, COUNTRY_PRESETS, INSTAGRAM_HANDLE, INSTAGRAM_URL, SUPPORT_EMAIL } from './data/content';
 import { LEGAL_CONTENT } from './data/legal';
 
 function getLegalDocFromPath(pathname) {
@@ -462,6 +463,17 @@ export default function App() {
                 <li>
                   <a href={`mailto:${SUPPORT_EMAIL}`} className="hover:text-[#005691]">
                     {SUPPORT_EMAIL}
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={INSTAGRAM_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 hover:text-[#005691]"
+                  >
+                    <Instagram className="w-3.5 h-3.5 text-[#005691]" />
+                    <span>{INSTAGRAM_HANDLE}</span>
                   </a>
                 </li>
               </ul>
