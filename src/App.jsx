@@ -26,7 +26,7 @@ import ThankYou from './components/ThankYou';
 import LegalPage from './components/LegalPage';
 import SupportForms from './components/SupportForms';
 import FaqSection from './components/FaqSection';
-import { APP_URL, CONTENT, COUNTRY_PRESETS, INSTAGRAM_HANDLE, INSTAGRAM_URL, SUPPORT_EMAIL } from './data/content';
+import { APP_URL, CONTENT, COUNTRY_PRESETS, INSTAGRAM_LABEL, INSTAGRAM_URL, SUPPORT_EMAIL } from './data/content';
 import { LEGAL_CONTENT } from './data/legal';
 
 function getLegalDocFromPath(pathname) {
@@ -349,6 +349,7 @@ export default function App() {
 
         {/* Support: Contact & PQRS */}
         <SupportForms
+          lang={lang}
           copy={copy}
           activeFormTab={activeFormTab}
           setActiveFormTab={setActiveFormTab}
@@ -405,13 +406,8 @@ export default function App() {
               </div>
               <ul className="space-y-2 text-sm text-[#4a5568]">
                 <li>
-                  <a href="#features" className="hover:text-[#005691]">
-                    {copy.nav.features}
-                  </a>
-                </li>
-                <li>
                   <a href="#workflow" className="hover:text-[#005691]">
-                    {copy.nav.workflow}
+                    {copy.nav.features}
                   </a>
                 </li>
                 <li>
@@ -473,7 +469,7 @@ export default function App() {
                     className="inline-flex items-center gap-1.5 hover:text-[#005691]"
                   >
                     <Instagram className="w-3.5 h-3.5 text-[#005691]" />
-                    <span>{INSTAGRAM_HANDLE}</span>
+                    <span>{INSTAGRAM_LABEL[lang]}</span>
                   </a>
                 </li>
               </ul>

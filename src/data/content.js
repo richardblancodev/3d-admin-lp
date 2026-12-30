@@ -1,7 +1,10 @@
 export const APP_URL = 'https://3d-admin-theta.vercel.app/';
 export const SUPPORT_EMAIL = 'support3dadmin@gmail.com';
 export const INSTAGRAM_URL = 'https://www.instagram.com/3dadmin_/';
-export const INSTAGRAM_HANDLE = '@3dadmin_';
+export const INSTAGRAM_LABEL = {
+  es: 'Instagram de 3D Admin',
+  en: '3D Admin Instagram',
+};
 
 export const COUNTRY_PRESETS = [
   { id: 'co', flag: '🇨🇴', name: { es: 'Colombia', en: 'Colombia' }, currency: 'COP', symbol: '$', taxLabel: 'IVA', taxRate: 19, samplePrice: '$124.900' },
@@ -21,7 +24,6 @@ export const CONTENT = {
   es: {
     nav: {
       features: 'Funcionalidades',
-      workflow: 'Cómo funciona',
       global: 'Países e impuestos',
       pricing: 'Precios',
       roadmap: 'Próximamente',
@@ -316,7 +318,6 @@ export const CONTENT = {
   en: {
     nav: {
       features: 'Features',
-      workflow: 'Workflow',
       global: 'Global & Taxes',
       pricing: 'Pricing',
       roadmap: 'Roadmap',
